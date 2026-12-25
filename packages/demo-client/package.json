@@ -1,0 +1,15 @@
+{
+  "name": "syncy-care-demo-client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "index.js",
+    "README.md"
+  ]
+}
